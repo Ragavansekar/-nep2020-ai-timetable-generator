@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-Based Timetable Generation System aligned with NEP 2020. Features a client-side genetic algorithm optimization solver, multidisciplinary course support, and automated UGC guidelines compliance audits.">
+  <title>NEP 2020 AI Timetable Generator</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <div id="app">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="logo-container">
+        <div class="logo-icon">AI</div>
+        <div class="logo-text">
+          <h2>NEP Scheduler</h2>
+          <span>AI-GENERATION</span>
+        </div>
+      </div>
+      
+      <ul class="nav-menu">
+        <li class="nav-item active" data-tab="dashboard">
+          <i class="fas fa-chart-line"></i>
+          <span>Dashboard</span>
+        </li>
+        <li class="nav-item" data-tab="setup">
+          <i class="fas fa-sliders-h"></i>
+          <span>Setup Wizard</span>
+        </li>
+        <li class="nav-item" data-tab="solver">
+          <i class="fas fa-brain"></i>
+          <span>AI Generator</span>
+        </li>
+        <li class="nav-item" data-tab="grid">
+          <i class="fas fa-calendar-alt"></i>
+          <span>Timetable Grid</span>
+        </li>
+        <li class="nav-item" data-tab="audit">
+          <i class="fas fa-clipboard-check"></i>
+          <span>NEP 2020 Audit</span>
+        </li>
+      </ul>
+      
+      <div class="sidebar-footer">
+        <div class="nep-badge">
+          <i class="fas fa-graduation-cap"></i>
+          <span>NEP 2020 Aligned</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Content -->
+    <main class="main-content">
+      <!-- Top header bar -->
+      <header class="top-header">
+        <div class="page-title">
+          <h1>Multidisciplinary Timetable</h1>
+          <p>National Education Policy (NEP 2020) Choice-Based Credit System (CBCS)</p>
+        </div>
+        <div class="header-actions">
+          <div style="font-size: 0.8rem; text-align: right; margin-right: 0.5rem; color: var(--text-muted);">
+            <div>Academic Session</div>
+            <div style="font-weight: 700; color: white;">2026 - 2027 (Sem I)</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- View Mount Point -->
+      <div id="view-mount">
+        <!-- Views rendered by app.js -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Application Logic -->
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
